@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no">
+<title>Two Months With You ♡</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- All letter content lives in script.js, at the top, under "EDIT YOUR LETTERS HERE" -->
+
+<div id="ambient"></div>
+
+<!-- SCREEN 1: INTRO -->
+<div id="intro-screen" class="desk-texture">
+  <div class="intro-label script">I made something for you&hellip;</div>
+  <div class="envelope-wrap" id="intro-envelope">
+    <div class="envelope">
+      <div class="body"></div>
+      <div class="flap"></div>
+      <div class="seal">♡</div>
+    </div>
+  </div>
+  <div class="intro-sub script">tap to open <span class="heart">♡</span></div>
+</div>
+
+<!-- SCREEN 2: DESK -->
+<div id="desk-screen" class="desk-texture">
+  <div class="desk-header">
+    <div class="desk-title script">Two Months With You <span class="heart">♡</span></div>
+    <div class="desk-subtitle">a few small things I wanted you to have</div>
+    <div class="desk-date" id="desk-date"></div>
+  </div>
+
+  <div class="desk-surface" id="desk-surface"></div>
+
+  <div class="progress-track" id="progress-track"></div>
+</div>
+
+<!-- LETTER OVERLAY -->
+<div id="letter-overlay">
+  <div class="letter-sheet" id="letter-sheet">
+    <button class="letter-close" id="letter-close" aria-label="Close">&times;</button>
+    <div class="letter-title" id="letter-title"></div>
+    <div class="letter-rule"></div>
+    <div class="letter-body" id="letter-body"></div>
+    <div class="letter-signoff" id="letter-signoff"></div>
+  </div>
+</div>
+
+<div id="completion-note">every letter, opened. happy two months. ♡</div>
+
+<script src="script.js"></script>
+</body>
+</html>
